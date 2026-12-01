@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Debug_Nuget_Local" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+  </Folder>
+  <Project Path="NUnitTests/NUnitTests.csproj">
+    <BuildType Solution="Debug_Nuget_Local|*" Project="Debug" />
+  </Project>
+  <Project Path="tnt.reflection/TNT.Reflection.csproj" />
+</Solution>
